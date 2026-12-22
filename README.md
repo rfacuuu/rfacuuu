@@ -18,13 +18,13 @@
 
 ## Selected work
 
-**Paygod** · Design and product. Institutional payments on Avalanche with cryptographic privacy. Winner of the AVAX Hackathon LATAM.
+**Paygod** · Winner, AVAX Hackathon LATAM · Design and product. Institutional payments on Avalanche with cryptographic privacy.
 
-**Consient** · Design and product. AI plant-health diagnostics for agricultural producers in the NOA. Biotech track winner at the Aleph Hackathon.
+**Consient** · Biotech track winner, Aleph Hackathon · Design and product. AI plant-health diagnostics for agricultural producers in the NOA.
 
-**Leaders** · Co-founder and design. Mentorship platform connecting women mentors with students. Selected for JCI 360° BAP and Ashoka AI COM 2026.
+**Leaders** · Selected for JCI 360° BAP and Ashoka AI COM 2026 · Co-founder and design. Mentorship platform connecting women mentors with students.
 
-**Gisely** · Founder, design and strategy. Visual thinking and study platform on an infinite canvas, in active development.
+**Coyuyo** · Design and product. Free bus app for Salta with a shade map of the whole city, hour by hour.
 
 ## Stack
 
