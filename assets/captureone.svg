@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+<style>rect{fill:#59636e}@media (prefers-color-scheme: dark){rect{fill:#c9d1d9}}</style>
+<mask id="m"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAABwklEQVR42u1Z7a7DIAhly32vsidjezLaJ3N/arKYKijgslxJTLtkRQ8c5cNbSgl+We7w47IALAD/HcCfsz4EgO18lrKfz+Pj3S4pJevAlBKfo0fIYW4zAEp2MQG5DQYyBABu0ORV/M7UyvK8+Pb58V0oha6szieVrHoomkLksHBJJ0VRiArXt1xeUgYKakm6dwB4eFJIYyVUnkRc+f7Ku24UkhZPTqcPFv9BDwDl4rSbOu8POkfNO9jQxx4AWlYb2dSkAKH2Qo/1yfH0kPiOWi9IE3FjgdZo2s33EQA17kv7YtQT3TruwrlfC/0opAVaeRWZKc6qB1ARnLSyV4wWBgArk4/KEVWRYWWSzRnA9JLysHBWoJArgFnWpRke2BQ0g694QxlouBHgrPWAKZh5BDL+ZiDrSSUwOJWgCAAtGlmSubL44VEPWznqlU7DqHd7ecodBU0uZLBR0LBgFPIqKXkAhKY2lvSgFwDthiPlwtGrvTKzrdJq6oa3VVqb1tLbRGtjy6u1SJ1RtNZDCm8tariewWCxYBTaKyGBbEZ73dRf9bjgsByj1kRw+H5Ak9/jRap8eNcaEQDWLeUCsAAsAHp5A25H+rewXH9tAAAAAElFTkSuQmCC" width="48" height="48" preserveAspectRatio="none"/></mask>
+<rect width="48" height="48" mask="url(#m)"/>
+</svg>
