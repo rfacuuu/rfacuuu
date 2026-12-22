@@ -10,10 +10,6 @@
 <img src="https://img.shields.io/badge/JCI_Salta-Communications_Director-1a7f37?style=flat-square" height="20" alt="JCI Salta">
 </p>
 
-## Now
-
-Co-founder of Argentina.dev. Staff at SaltaDev and SaltaGaming. Co-leader of Friends of Figma Salta.
-
 ## What I do
 
 - **Brand identity.** Logos, brand systems and communication pieces that hold up across formats.
